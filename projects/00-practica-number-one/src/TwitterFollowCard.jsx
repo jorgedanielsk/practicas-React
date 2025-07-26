@@ -13,13 +13,6 @@
 
     const handleClick = () => {
         setIsFollowing(!isFollowing);
-/*         if (isFollowing) {
-        isFollowing = false;
-        setIsFollowing(isFollowing);
-        } else if (!isFollowing) {
-        isFollowing = true;
-        setIsFollowing(isFollowing);
-        } */
     };
 
     return (
