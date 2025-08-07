@@ -4,7 +4,10 @@
     color: #fff;
     font-size: .8rem;
     justify-content: space-between;
-    
+    background: #77777762;
+    border: 0;
+    border-radius: 8px;
+    padding: 15px 20px;
 }
 
 .tw-followCard-header{
@@ -42,13 +45,6 @@
     color: #fff;
 }
 
-.tw-followCard-button.is-following{
-    border: 1px solid rgb(76, 0, 175);
-    box-shadow: 0 0 15px 5px rgb(108, 0, 250);
-    background: #4b28aa;
-    color: #fff;
-}
-
 .tw-followCard-button:hover{
     border: 1px solid rgb(175, 0, 137);
     background: #b10052;
@@ -56,10 +52,42 @@
     transition: .3s ease background-color;
 }
 
+.tw-followCard-text{
+    display: block;
+}
+
+.tw-followCard-button.is-following{
+    border: 1px solid rgb(76, 0, 175);
+    box-shadow: 0 0 15px 5px rgb(108, 0, 250);
+    background: #4b28aa;
+    color: #fff;
+    width: 140px;
+}
+
+
 .tw-followCard-button.is-following:hover{
     transition: .3s ease background;
     border: 1px solid rgb(61, 0, 141);
     box-shadow: 0 0 15px 5px rgb(41, 0, 95);
     background: #1c0069ad;
     color: #fff;
+}
+
+.tw-followCard-button.tw-followCard-button.is-following:hover .tw-followCard-text{
+    display: none;
+}
+
+.tw-followCard-button.tw-followCard-button.is-following:hover .tw-followCard-stopFollow{
+    display: block;
+}
+
+.tw-followCard-stopFollow{
+    display: none;
+}
+
+.App{
+    background: #292929;
+    border: 0;
+    border-radius: 8px;
+    padding: 15px 20px; 
 }
