@@ -8,13 +8,10 @@ export function Card() {
 
     const [page, setPage] = useState(1)
     const [displayedUsers, setDisplayedUsers] = useState([])
-    const [idUser, setIdUser] = useState([]);
 
     const { data, loading, error } = UseFetch(
         `https://frontend-test-assignment-api.abz.agency/api/v1/users?page=${page}`
     )
-
-
 
 
     if (loading) {
@@ -39,13 +36,6 @@ export function Card() {
         }
     }
 
-    const BtnDelete = () => {
-
-        setIdUser(idUser);
-        console.log(setIdUser(data.users))
-
-    }
-
 
 
     const faviIcon = <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.8} className="icon">
@@ -65,7 +55,7 @@ export function Card() {
                         <p>📞 {user.phone}</p>
                         <button className='btn-Delete'>
                             <span>{faviIcon}</span>
-                            <span className='txt-Delete' key={user.id} onClick={BtnDelete()}>Delete</span>
+                            <span className='txt-Delete'>Delete</span>
                         </button>
                     </div>
                 ))}
